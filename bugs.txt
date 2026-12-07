@@ -1,4 +1,4 @@
 # バグを再現する文字列を1行に1つ書く（3つ以上）。
-abc
-ab_c_ab
-hello
+aabc 2
+aaabc 3
+xaabc 3
